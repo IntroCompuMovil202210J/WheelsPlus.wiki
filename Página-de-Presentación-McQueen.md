@@ -22,7 +22,9 @@ No obstante.
 
 ### Mariana Rojas Galavís
 
-A lo mejor.
+Soy estudiante de séptimo semestre de ingeniería de sistemas de la Pontificia Universidad Javeriana. Cuento con experiencia en programación en los lenguajes de C/C++ y Java. Mis principales aficiones son el deporte, la música y el cine. 
+
+
 
 ### Andrés Felipe Vásquez Rendón
 
