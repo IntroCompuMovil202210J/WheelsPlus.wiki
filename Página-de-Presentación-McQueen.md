@@ -10,7 +10,10 @@ Wheels+ es una aplicación móvil que facilita la búsqueda, interacción y cont
 
 ### Juan Alejandro Díaz Lote
 
-Sin embargo.
+Hola!
+Soy un estudiante de séptimo semestre de Ingeniería de Sistemas con experiencia en multiples lenguajes de programación. Me gustan los videojuegos, toda clase de deportes y escuchas música. 
+ 
+
 
 ### Santiago Fernández Becerra
 
