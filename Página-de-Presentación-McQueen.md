@@ -13,7 +13,7 @@ Wheels+ es una aplicación móvil que facilita la búsqueda, interacción y cont
 Hola!
 Soy un estudiante de séptimo semestre de Ingeniería de Sistemas con experiencia en multiples lenguajes de programación. Me gustan los videojuegos, toda clase de deportes y escuchas música.
  
-<img src="https://github.com/IntroCompuMovil202210J/Wheels-/blob/1f970866c486d13886437c97035e0caf9a2361c8/Img/7441CACA-42F4-4AF0-8934-0606B34E7E6E_1_201_a.jpeg" width="300">
+<img src="https://github.com/IntroCompuMovil202210J/Wheels-/blob/1f970866c486d13886437c97035e0caf9a2361c8/Img/alejo.jpeg" width="300">
 
 ### Santiago Fernández Becerra
 
