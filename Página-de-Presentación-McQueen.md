@@ -37,7 +37,7 @@ Estudiante de septimo semestre de ingenieria de sistemas, mis lenguajes de progr
 
 Estudiante de septimo semestre de ingenieria de sistemas.
 
-<a href="https://ibb.co/DGHy5JR"><img src="https://i.ibb.co/f8z54gx/ME-1.jpg" alt="ME-1" border="0"></a>
+<a href="https://ibb.co/DGHy5JR"><img src="https://i.ibb.co/DGHy5JR/ME-1.jpg" alt="ME-1" border="0"></a>
 
 ## Entregables
 
