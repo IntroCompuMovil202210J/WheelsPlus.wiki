@@ -35,6 +35,8 @@ Soy estudiante de séptimo semestre de ingeniería de sistemas de la Pontificia 
 
 Estudiante de septimo semestre de ingenieria de sistemas, mis lenguajes de programación mas usados son C++, Java y python, sin embargo me gusta aprender cada día nuevas cosas. Soy fanático de los videojuegos, la musica y las tecnologias.
 
+<a href="https://ibb.co/S3yfqLp"><img src="https://i.ibb.co/sVRWLBr/andresVR.jpg" alt="andresVR" border="0"></a>
+
 ## Entregables
 
 ### Diagrama de historias de usuario
