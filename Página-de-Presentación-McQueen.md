@@ -33,7 +33,7 @@ Soy estudiante de séptimo semestre de ingeniería de sistemas de la Pontificia 
 
 ### Andrés Felipe Vásquez Rendón
 
-Estudiante de septimo semestre de ingenieria de sistemas, mis lenguajes de programación mas usados son C++, Java y python, sin embargo me gusta aprender cada día nuevas cosas. 
+Estudiante de septimo semestre de ingenieria de sistemas, mis lenguajes de programación mas usados son C++, Java y python, sin embargo me gusta aprender cada día nuevas cosas. Soy fanático de los videojuegos, la musica y las tecnologias.
 
 ## Entregables
 
