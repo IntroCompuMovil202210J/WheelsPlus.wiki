@@ -33,9 +33,11 @@ Estudiante de septimo semestre de ingenieria de sistemas, mis lenguajes de progr
 
 <a href="https://ibb.co/S3yfqLp"><img src="https://i.ibb.co/sVRWLBr/andresVR.jpg" alt="andresVR" border="0"></a>
 
-### Fabián Andrés Olarte Vargas
+### Fabian Andres Olarte Vargas
 
-No obstante.
+Estudiante de septimo semestre de ingenieria de sistemas.
+
+<a href="https://ibb.co/DGHy5JR"><img src="https://i.ibb.co/f8z54gx/ME-1.jpg" alt="ME-1" border="0"></a>
 
 ## Entregables
 
