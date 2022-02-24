@@ -24,7 +24,7 @@ No obstante.
 
 Soy estudiante de séptimo semestre de ingeniería de sistemas de la Pontificia Universidad Javeriana. Cuento con experiencia en programación en los lenguajes de C/C++ y Java. Mis principales aficiones son el deporte, la música y el cine. 
 
-![](https://github.com/IntroCompuMovil202210J/Wheels-/blob/1f970866c486d13886437c97035e0caf9a2361c8/Img/mr.jpeg)
+<img src="https://github.com/IntroCompuMovil202210J/Wheels-/blob/1f970866c486d13886437c97035e0caf9a2361c8/Img/mr.jpeg" width="400">
 
 ### Andrés Felipe Vásquez Rendón
 
