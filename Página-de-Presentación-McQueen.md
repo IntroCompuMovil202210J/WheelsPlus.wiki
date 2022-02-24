@@ -4,7 +4,7 @@
 
 Wheels+ es una aplicación móvil que facilita la búsqueda, interacción y contacto de conductores que promuevan el uso de carro compartido con un enfoque de contexto universitario. 
 
-<a href="https://ibb.co/q5Q2cBn"><img src="https://i.ibb.co/Hd89b72/Logo.png" alt="Logo" border="0"></a>
+<a href="https://ibb.co/7n5yTK5"><img src="https://i.ibb.co/2vQKLdQ/Logo.png" alt="Logo" border="0"></a>
 
 ## Integrantes
 
@@ -14,7 +14,9 @@ Sin embargo.
 
 ### Santiago Fernández Becerra
 
-Un tipo serio que 
+Estudiante de séptimo semestre de Ingeniería de Sistemas con experiencia en lenguajes de programación tales como C/C++, Java y Python. Mis pasatiempos son los videojuegos, las series y la lectura. 
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/p0v90Jh/Pfp.jpg" alt="Pfp" border="0"></a>
 
 ### Fabián Andrés Olarte Vargas
 
@@ -34,11 +36,11 @@ En efecto.
 
 ### Diagrama de historias de usuario
 
-<a href="https://ibb.co/Rp3zLbt"><img src="https://i.ibb.co/xS1JVLw/User-Story-Map.png" alt="User-Story-Map" border="0"></a>
+<a href="https://ibb.co/KzwyXPt"><img src="https://i.ibb.co/Xk8JbQn/User-Story-Map.png" alt="User-Story-Map" border="0"></a>
 
 ### Diagrama inicial de clases
 
-<a href="https://ibb.co/bmxCF8K"><img src="https://i.ibb.co/r0gz31w/DDC.png" alt="DDC" border="0"></a>
+<a href="https://ibb.co/KrPp1HQ"><img src="https://i.ibb.co/pL7Bmps/DDC.png" alt="DDC" border="0"></a>
 
 ### Enlace de Mockups
 
