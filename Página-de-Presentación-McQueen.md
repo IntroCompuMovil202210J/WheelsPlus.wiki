@@ -21,10 +21,6 @@ Estudiante de séptimo semestre de Ingeniería de Sistemas con experiencia en le
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/p0v90Jh/Pfp.jpg" alt="Pfp" border="0"></a>
 
-### Fabián Andrés Olarte Vargas
-
-No obstante.
-
 ### Mariana Rojas Galavís
 
 Soy estudiante de séptimo semestre de ingeniería de sistemas de la Pontificia Universidad Javeriana. Cuento con experiencia en programación en los lenguajes de C/C++ y Java. Mis principales aficiones son el deporte, la música y el cine. 
@@ -36,6 +32,10 @@ Soy estudiante de séptimo semestre de ingeniería de sistemas de la Pontificia 
 Estudiante de septimo semestre de ingenieria de sistemas, mis lenguajes de programación mas usados son C++, Java y python, sin embargo me gusta aprender cada día nuevas cosas. Soy fanático de los videojuegos, la musica y las tecnologias.
 
 <a href="https://ibb.co/S3yfqLp"><img src="https://i.ibb.co/sVRWLBr/andresVR.jpg" alt="andresVR" border="0"></a>
+
+### Fabián Andrés Olarte Vargas
+
+No obstante.
 
 ## Entregables
 
