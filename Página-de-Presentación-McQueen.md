@@ -31,13 +31,13 @@ Soy estudiante de séptimo semestre de ingeniería de sistemas de la Pontificia 
 
 Estudiante de septimo semestre de ingenieria de sistemas, mis lenguajes de programación mas usados son C++, Java y python, sin embargo me gusta aprender cada día nuevas cosas. Soy fanático de los videojuegos, la musica y las tecnologias.
 
-<a href="https://ibb.co/S3yfqLp"><img src="https://i.ibb.co/sVRWLBr/andresVR.jpg" alt="andresVR" border="0"></a>
+<a href="https://ibb.co/S3yfqLp"><img src="https://i.ibb.co/sVRWLBr/andresVR.jpg" alt="andresVR" border="0" width="300"></a>
 
 ### Fabian Andres Olarte Vargas
 
 Estudiante de septimo semestre de ingenieria de sistemas.
 
-<a href="https://ibb.co/DGHy5JR"><img src="https://i.ibb.co/f8z54gx/ME-1.jpg" alt="ME-1" border="0"></a>
+<a href="https://ibb.co/DGHy5JR"><img src="https://i.ibb.co/f8z54gx/ME-1.jpg" alt="ME-1" border="0" width="300"></a>
 
 ## Entregables
 
