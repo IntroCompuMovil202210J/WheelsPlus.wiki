@@ -11,7 +11,7 @@ Wheels+ es una aplicación móvil que facilita la búsqueda, interacción y cont
 ### Juan Alejandro Díaz Lote
 
 Hola!
-Soy un estudiante de séptimo semestre de Ingeniería de Sistemas con experiencia en multiples lenguajes de programación. Me gustan los videojuegos, toda clase de deportes y escuchas música.
+Soy un estudiante de séptimo semestre de Ingeniería de Sistemas con experiencia en múltiples lenguajes de programación. Me gustan los videojuegos, toda clase de deportes y escuchas música.
  
 <img src="https://github.com/IntroCompuMovil202210J/Wheels-/blob/1f970866c486d13886437c97035e0caf9a2361c8/Img/alejo.png" width="300">
 
@@ -29,13 +29,13 @@ Soy estudiante de séptimo semestre de ingeniería de sistemas de la Pontificia 
 
 ### Andrés Felipe Vásquez Rendón
 
-Estudiante de septimo semestre de ingenieria de sistemas, mis lenguajes de programación mas usados son C++, Java y python, sin embargo me gusta aprender cada día nuevas cosas. Soy fanático de los videojuegos, la musica y las tecnologias.
+Estudiante de séptimo semestre de ingeniería de sistemas, mis lenguajes de programación mas usados son C++, Java y Python, sin embargo me gusta aprender cada día nuevas cosas. Soy fanático de los videojuegos, la música y las tecnologías.
 
 <a href="https://ibb.co/S3yfqLp"><img src="https://i.ibb.co/sVRWLBr/andresVR.jpg" alt="andresVR" border="0" width="300"></a>
 
-### Fabian Andres Olarte Vargas
+### Fabian Andrés Olarte Vargas
 
-Estudiante de septimo semestre de ingenieria de sistemas.
+Estudiante de séptimo semestre de ingeniería de sistemas.
 
 <a href="https://ibb.co/DGHy5JR"><img src="https://i.ibb.co/f8z54gx/ME-1.jpg" alt="ME-1" border="0" width="300"></a>
 
@@ -48,6 +48,10 @@ Estudiante de septimo semestre de ingenieria de sistemas.
 ### Diagrama inicial de clases
 
 <a href="https://ibb.co/KrPp1HQ"><img src="https://i.ibb.co/pL7Bmps/DDC.png" alt="DDC" border="0"></a>
+
+### Diagrama de clases Primera Entrega
+
+<a href="https://ibb.co/7YdM1jv"><img src="https://i.ibb.co/dWwC5jB/Diagrama-de-Clases-Wheels.png" alt="DDCPE" border="0"></a>
 
 ### Enlace de Mockups
 
