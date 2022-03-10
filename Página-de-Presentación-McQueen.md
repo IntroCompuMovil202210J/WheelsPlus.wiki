@@ -13,7 +13,7 @@ Wheels+ es una aplicación móvil que facilita la búsqueda, interacción y cont
 Hola!
 Soy un estudiante de séptimo semestre de Ingeniería de Sistemas con experiencia en múltiples lenguajes de programación. Me gustan los videojuegos, toda clase de deportes y escuchas música.
  
-<a href="https://ibb.co/z7QfdSc"><img src="https://i.ibb.co/HxBgZrv/alejandro-diaz.jpg" alt="alejandro-diaz" border="0"></a>
+<a href="https://ibb.co/z7QfdSc"><img src="https://i.ibb.co/HxBgZrv/alejandro-diaz.jpg" alt="alejandro-diaz" border="0" width="300"></a>
 
 ### Santiago Fernández Becerra
 
