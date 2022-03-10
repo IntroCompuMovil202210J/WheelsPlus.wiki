@@ -43,7 +43,7 @@ Estudiante de séptimo semestre de ingeniería de sistemas.
 
 ### Diagrama de historias de usuario
 
-<a href="https://ibb.co/KzwyXPt"><img src="https://i.ibb.co/Xk8JbQn/User-Story-Map.png" alt="User-Story-Map" border="0"></a>
+<a href="https://ibb.co/Lz8BYPM"><img src="https://i.ibb.co/d0rXjcS/HDU.png" alt="HDU" border="0"></a>
 
 ### Diagrama inicial de clases
 
