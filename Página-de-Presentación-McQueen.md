@@ -4,7 +4,7 @@
 
 Wheels+ es una aplicación móvil que facilita la búsqueda, interacción y contacto de conductores que promuevan el uso de carro compartido con un enfoque de contexto universitario. 
 
-<a href="https://ibb.co/7n5yTK5"><img src="https://i.ibb.co/2vQKLdQ/Logo.png" alt="Logo" border="0"></a>
+<a href="https://ibb.co/7n5yTK5"><img src="https://i.ibb.co/2vQKLdQ/Logo.png" alt="Logo" border="0" width="300"></a>
 
 ## Integrantes
 
@@ -53,6 +53,10 @@ Estudiante de séptimo semestre de ingeniería de sistemas.
 
 <a href="https://ibb.co/7YdM1jv"><img src="https://i.ibb.co/dWwC5jB/Diagrama-de-Clases-Wheels.png" alt="DDCPE" border="0"></a>
 
-### Enlace de Mockups
+### Enlace de Mockups iniciales
 
 <a href="https://www.figma.com/file/lCHzG5JeO7zkkqCq0v9EjU/Wheels%2B?node-id=0%3A1">Mockups Figma</a>
+
+### Enlace de corrección de Mockups y demás ideas de diseño
+
+<a href="https://www.figma.com/file/Gx4L7Ug6jQ34Hkl60yYVdB/Wheels">Mockups Figma Corregidos</a>
