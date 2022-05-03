@@ -1,4 +1,4 @@
-## Entregables
+# Entregables
 
 ## Diagrama de historias de usuario
 
