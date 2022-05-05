@@ -2,7 +2,9 @@
 
 ## Diagrama de historias de usuario
 
-<a href="https://ibb.co/Lz8BYPM"><img src="https://i.ibb.co/d0rXjcS/HDU.png" alt="HDU" border="0"></a>
+<a href="https://ibb.co/1RFXDGj"><img src="https://i.ibb.co/XFc5hxM/image.png" alt="image" border="0"></a>
+
+<a href="https://miro.com/welcomeonboard/cFF6MDZHRGFFTGRZcUt5cksyejhxdUNwTDMxcmxYMHpiM0VvQVJYMzN3eUMyWkREdEdja3BMdGRSazdJdUpoMHwzMDc0NDU3MzU0NjQ0MzI0NzIy?share_link_id=197726123347">Historias de Usuario</a>
 
 ## Diagrama de clases Segunda Entrega
 
